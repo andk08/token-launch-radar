@@ -1,0 +1,2203 @@
+{
+  "as_of": "2026-12-15",
+  "source": "Synthetic example data (not market data)",
+  "floor_usd": 1000000,
+  "protocols": [
+    {
+      "slug": "basalt-markets",
+      "name": "Basalt Markets",
+      "category": "Lending",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 1805101764,
+      "change_7d": 15,
+      "mcap_usd": 1222670493,
+      "listed_at": "2022-01-09",
+      "gecko_id": "basalt-markets",
+      "symbol": "BM"
+    },
+    {
+      "slug": "sable-yield",
+      "name": "Sable Yield",
+      "category": "Lending",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 142996240,
+      "change_7d": 16.2,
+      "mcap_usd": 95128826,
+      "listed_at": "2023-03-09",
+      "gecko_id": "sable-yield",
+      "symbol": "SY"
+    },
+    {
+      "slug": "garnet-index",
+      "name": "Garnet Index",
+      "category": "Lending",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 1427196832,
+      "change_7d": 0.4,
+      "mcap_usd": 2683246224,
+      "listed_at": "2023-04-11",
+      "gecko_id": "garnet-index",
+      "symbol": "GI"
+    },
+    {
+      "slug": "tide-cover",
+      "name": "Tide Cover",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 1403690737,
+      "change_7d": 4.4,
+      "mcap_usd": 4358864086,
+      "listed_at": "2025-07-16",
+      "gecko_id": "tide-cover",
+      "symbol": "TC"
+    },
+    {
+      "slug": "amber-lend",
+      "name": "Amber Lend",
+      "category": "Dexes",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 896050159,
+      "change_7d": 2.3,
+      "mcap_usd": 2704424071,
+      "listed_at": "2024-10-25",
+      "gecko_id": "amber-lend",
+      "symbol": "AL"
+    },
+    {
+      "slug": "amber-pay",
+      "name": "Amber Pay",
+      "category": "Dexes",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 1145743440,
+      "change_7d": 13.7,
+      "mcap_usd": 1026053544,
+      "listed_at": "2022-11-07",
+      "gecko_id": "amber-pay",
+      "symbol": "AP"
+    },
+    {
+      "slug": "fable-index",
+      "name": "Fable Index",
+      "category": "Dexes",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 1556574455,
+      "change_7d": 11.4,
+      "mcap_usd": 3842899828,
+      "listed_at": "2024-04-14",
+      "gecko_id": "fable-index",
+      "symbol": "FI"
+    },
+    {
+      "slug": "mesa-pool",
+      "name": "Mesa Pool",
+      "category": "Dexes",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 1626027598,
+      "change_7d": 15.6,
+      "mcap_usd": 4498621431,
+      "listed_at": "2022-12-04",
+      "gecko_id": "mesa-pool",
+      "symbol": "MP"
+    },
+    {
+      "slug": "sable-perps",
+      "name": "Sable Perps",
+      "category": "Yield",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 482813360,
+      "change_7d": 20.8,
+      "mcap_usd": 932175281,
+      "listed_at": "2025-11-02",
+      "gecko_id": "sable-perps",
+      "symbol": "SP"
+    },
+    {
+      "slug": "north-markets",
+      "name": "North Markets",
+      "category": "Yield",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 1241929013,
+      "change_7d": -11.4,
+      "mcap_usd": 2639959366,
+      "listed_at": "2023-12-11",
+      "gecko_id": "north-markets",
+      "symbol": "NM"
+    },
+    {
+      "slug": "quartz-pay",
+      "name": "Quartz Pay",
+      "category": "Yield",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 868114910,
+      "change_7d": 23.5,
+      "mcap_usd": 1089496143,
+      "listed_at": "2023-10-20",
+      "gecko_id": "quartz-pay",
+      "symbol": "QP"
+    },
+    {
+      "slug": "kite-vault",
+      "name": "Kite Vault",
+      "category": "Yield",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 132707873,
+      "change_7d": 6.2,
+      "mcap_usd": 437098770,
+      "listed_at": "2022-10-23",
+      "gecko_id": "kite-vault",
+      "symbol": "KV"
+    },
+    {
+      "slug": "fable-pay",
+      "name": "Fable Pay",
+      "category": "Derivatives",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 1986529967,
+      "change_7d": -4.3,
+      "mcap_usd": 1606895034,
+      "listed_at": "2022-09-02",
+      "gecko_id": "fable-pay",
+      "symbol": "FP"
+    },
+    {
+      "slug": "quartz-perps",
+      "name": "Quartz Perps",
+      "category": "Derivatives",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 801445534,
+      "change_7d": -8.1,
+      "mcap_usd": 1362313339,
+      "listed_at": "2022-02-16",
+      "gecko_id": "quartz-perps",
+      "symbol": "QP"
+    },
+    {
+      "slug": "juniper-lend",
+      "name": "Juniper Lend",
+      "category": "Derivatives",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 639303262,
+      "change_7d": 10.6,
+      "mcap_usd": 1225031188,
+      "listed_at": "2024-09-25",
+      "gecko_id": "juniper-lend",
+      "symbol": "JL"
+    },
+    {
+      "slug": "harbor-vault",
+      "name": "Harbor Vault",
+      "category": "Derivatives",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 1971005889,
+      "change_7d": -12.1,
+      "mcap_usd": 6579156106,
+      "listed_at": "2024-11-01",
+      "gecko_id": "harbor-vault",
+      "symbol": "HV"
+    },
+    {
+      "slug": "garnet-pay",
+      "name": "Garnet Pay",
+      "category": "Prediction Market",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 1629960359,
+      "change_7d": -14.3,
+      "mcap_usd": 2642921654,
+      "listed_at": "2022-11-09",
+      "gecko_id": "garnet-pay",
+      "symbol": "GP"
+    },
+    {
+      "slug": "quartz-index",
+      "name": "Quartz Index",
+      "category": "Prediction Market",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 1838359030,
+      "change_7d": 20.7,
+      "mcap_usd": 454638470,
+      "listed_at": "2024-12-05",
+      "gecko_id": "quartz-index",
+      "symbol": "QI"
+    },
+    {
+      "slug": "garnet-vault",
+      "name": "Garnet Vault",
+      "category": "Prediction Market",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 750890843,
+      "change_7d": -10.8,
+      "mcap_usd": 1349562367,
+      "listed_at": "2022-05-03",
+      "gecko_id": "garnet-vault",
+      "symbol": "GV"
+    },
+    {
+      "slug": "quartz-yield",
+      "name": "Quartz Yield",
+      "category": "Prediction Market",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 1789940692,
+      "change_7d": -9,
+      "mcap_usd": 5170333115,
+      "listed_at": "2024-04-28",
+      "gecko_id": "quartz-yield",
+      "symbol": "QY"
+    },
+    {
+      "slug": "onyx-yield",
+      "name": "Onyx Yield",
+      "category": "RWA",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 192967818,
+      "change_7d": 22.5,
+      "mcap_usd": 659344372,
+      "listed_at": "2023-12-26",
+      "gecko_id": "onyx-yield",
+      "symbol": "OY"
+    },
+    {
+      "slug": "sable-pool",
+      "name": "Sable Pool",
+      "category": "RWA",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 1880228924,
+      "change_7d": 18.2,
+      "mcap_usd": 1669453344,
+      "listed_at": "2025-04-23",
+      "gecko_id": "sable-pool",
+      "symbol": "SP"
+    },
+    {
+      "slug": "prairie-pay",
+      "name": "Prairie Pay",
+      "category": "RWA",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 1231383818,
+      "change_7d": -5.6,
+      "mcap_usd": 1716411668,
+      "listed_at": "2023-07-10",
+      "gecko_id": "prairie-pay",
+      "symbol": "PP"
+    },
+    {
+      "slug": "delta-pool",
+      "name": "Delta Pool",
+      "category": "RWA",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 1417201094,
+      "change_7d": 22.6,
+      "mcap_usd": 4015684325,
+      "listed_at": "2023-01-06",
+      "gecko_id": "delta-pool",
+      "symbol": "DP"
+    },
+    {
+      "slug": "harbor-perps",
+      "name": "Harbor Perps",
+      "category": "Insurance",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 1939985083,
+      "change_7d": 16,
+      "mcap_usd": 3805649704,
+      "listed_at": "2024-09-17",
+      "gecko_id": "harbor-perps",
+      "symbol": "HP"
+    },
+    {
+      "slug": "tide-lend",
+      "name": "Tide Lend",
+      "category": "Insurance",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 1819143669,
+      "change_7d": -3.2,
+      "mcap_usd": 4182573285,
+      "listed_at": "2025-01-03",
+      "gecko_id": "tide-lend",
+      "symbol": "TL"
+    },
+    {
+      "slug": "delta-cover",
+      "name": "Delta Cover",
+      "category": "Insurance",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 387106400,
+      "change_7d": 23.9,
+      "mcap_usd": 1307762672,
+      "listed_at": "2024-06-08",
+      "gecko_id": "delta-cover",
+      "symbol": "DC"
+    },
+    {
+      "slug": "quartz-pool",
+      "name": "Quartz Pool",
+      "category": "Insurance",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 1622038766,
+      "change_7d": 12.7,
+      "mcap_usd": 4226006770,
+      "listed_at": "2022-07-10",
+      "gecko_id": "quartz-pool",
+      "symbol": "QP"
+    },
+    {
+      "slug": "fable-vault",
+      "name": "Fable Vault",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 1489371008,
+      "change_7d": -9.2,
+      "mcap_usd": 2073711298,
+      "listed_at": "2023-09-09",
+      "gecko_id": "fable-vault",
+      "symbol": "FV"
+    },
+    {
+      "slug": "lumen-yield",
+      "name": "Lumen Yield",
+      "category": "Payments",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 530041294,
+      "change_7d": 21.4,
+      "mcap_usd": 1180273061,
+      "listed_at": "2025-10-15",
+      "gecko_id": "lumen-yield",
+      "symbol": "LY"
+    },
+    {
+      "slug": "quartz-vault",
+      "name": "Quartz Vault",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 572005840,
+      "change_7d": 23.8,
+      "mcap_usd": 245044308,
+      "listed_at": "2025-06-24",
+      "gecko_id": "quartz-vault",
+      "symbol": "QV"
+    },
+    {
+      "slug": "cinder-vault",
+      "name": "Cinder Vault",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 192950835,
+      "change_7d": 21,
+      "mcap_usd": 426307492,
+      "listed_at": "2025-05-20",
+      "gecko_id": "cinder-vault",
+      "symbol": "CV"
+    },
+    {
+      "slug": "lumen-cover",
+      "name": "Lumen Cover",
+      "category": "Indexes",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 1322556254,
+      "change_7d": -10,
+      "mcap_usd": 908963957,
+      "listed_at": "2022-09-09",
+      "gecko_id": "lumen-cover",
+      "symbol": "LC"
+    },
+    {
+      "slug": "prairie-pool",
+      "name": "Prairie Pool",
+      "category": "Indexes",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 183731744,
+      "change_7d": -11.6,
+      "mcap_usd": 333580915,
+      "listed_at": "2023-01-03",
+      "gecko_id": "prairie-pool",
+      "symbol": "PP"
+    },
+    {
+      "slug": "fable-perps",
+      "name": "Fable Perps",
+      "category": "Indexes",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 1792792696,
+      "change_7d": 19,
+      "mcap_usd": 4347112815,
+      "listed_at": "2023-01-19",
+      "gecko_id": "fable-perps",
+      "symbol": "FP"
+    },
+    {
+      "slug": "indigo-pool",
+      "name": "Indigo Pool",
+      "category": "Indexes",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 1525798752,
+      "change_7d": 22.9,
+      "mcap_usd": 2973261418,
+      "listed_at": "2024-02-25",
+      "gecko_id": "indigo-pool",
+      "symbol": "IP"
+    },
+    {
+      "slug": "amber-vault",
+      "name": "Amber Vault",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 229945162,
+      "change_7d": 56.7,
+      "mcap_usd": null,
+      "listed_at": "2025-06-21",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "quartz-swap",
+      "name": "Quartz Swap",
+      "category": "Lending",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 142977772,
+      "change_7d": 40.8,
+      "mcap_usd": null,
+      "listed_at": "2022-05-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mesa-pay",
+      "name": "Mesa Pay",
+      "category": "Insurance",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 651058520,
+      "change_7d": -18.5,
+      "mcap_usd": null,
+      "listed_at": "2022-05-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-index",
+      "name": "Ridge Index",
+      "category": "Indexes",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 119683195,
+      "change_7d": 6.7,
+      "mcap_usd": null,
+      "listed_at": "2025-11-19",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "cinder-lend",
+      "name": "Cinder Lend",
+      "category": "Insurance",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 299327314,
+      "change_7d": 33.6,
+      "mcap_usd": null,
+      "listed_at": "2022-05-07",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-yield",
+      "name": "Ridge Yield",
+      "category": "Insurance",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 878749116,
+      "change_7d": -8.5,
+      "mcap_usd": null,
+      "listed_at": "2022-06-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harbor-lend",
+      "name": "Harbor Lend",
+      "category": "Insurance",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 119747270,
+      "change_7d": 50.7,
+      "mcap_usd": null,
+      "listed_at": "2022-04-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "prairie-markets",
+      "name": "Prairie Markets",
+      "category": "Insurance",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 509745733,
+      "change_7d": -2.1,
+      "mcap_usd": null,
+      "listed_at": "2022-10-24",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "amber-swap",
+      "name": "Amber Swap",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 188750718,
+      "change_7d": 46.8,
+      "mcap_usd": null,
+      "listed_at": "2023-06-06",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "prairie-swap",
+      "name": "Prairie Swap",
+      "category": "Insurance",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 241084045,
+      "change_7d": 17.5,
+      "mcap_usd": null,
+      "listed_at": "2025-03-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "juniper-swap",
+      "name": "Juniper Swap",
+      "category": "Payments",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 104451285,
+      "change_7d": 59.9,
+      "mcap_usd": null,
+      "listed_at": "2025-11-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kite-pool",
+      "name": "Kite Pool",
+      "category": "Insurance",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 306234024,
+      "change_7d": -0.7,
+      "mcap_usd": null,
+      "listed_at": "2023-07-27",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mesa-cover",
+      "name": "Mesa Cover",
+      "category": "Insurance",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 657455062,
+      "change_7d": -1.7,
+      "mcap_usd": null,
+      "listed_at": "2025-11-09",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mesa-yield",
+      "name": "Mesa Yield",
+      "category": "Derivatives",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 750373231,
+      "change_7d": -9.6,
+      "mcap_usd": null,
+      "listed_at": "2022-09-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "indigo-index",
+      "name": "Indigo Index",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 524903713,
+      "change_7d": -22.7,
+      "mcap_usd": null,
+      "listed_at": "2024-01-23",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "amber-pool",
+      "name": "Amber Pool",
+      "category": "Insurance",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 142899713,
+      "change_7d": 24,
+      "mcap_usd": null,
+      "listed_at": "2023-01-25",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-lend",
+      "name": "Ridge Lend",
+      "category": "Payments",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 31199438,
+      "change_7d": -24.5,
+      "mcap_usd": null,
+      "listed_at": "2024-05-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-vault",
+      "name": "Ridge Vault",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 866522086,
+      "change_7d": -15.1,
+      "mcap_usd": null,
+      "listed_at": "2023-08-21",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "amber-perps",
+      "name": "Amber Perps",
+      "category": "Dexes",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 343465639,
+      "change_7d": -3.4,
+      "mcap_usd": null,
+      "listed_at": "2024-12-02",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyx-vault",
+      "name": "Onyx Vault",
+      "category": "Lending",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 564886198,
+      "change_7d": 4.5,
+      "mcap_usd": null,
+      "listed_at": "2022-01-20",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "juniper-cover",
+      "name": "Juniper Cover",
+      "category": "Insurance",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 346850210,
+      "change_7d": 58.2,
+      "mcap_usd": null,
+      "listed_at": "2025-03-02",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "garnet-markets",
+      "name": "Garnet Markets",
+      "category": "Payments",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 428259405,
+      "change_7d": 38.6,
+      "mcap_usd": null,
+      "listed_at": "2022-05-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumen-pay",
+      "name": "Lumen Pay",
+      "category": "Dexes",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 322269587,
+      "change_7d": 8.2,
+      "mcap_usd": null,
+      "listed_at": "2024-01-27",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-cover",
+      "name": "Ridge Cover",
+      "category": "Lending",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 543548869,
+      "change_7d": 17.9,
+      "mcap_usd": null,
+      "listed_at": "2023-01-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-pool",
+      "name": "Ridge Pool",
+      "category": "Prediction Market",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 532841215,
+      "change_7d": -3.4,
+      "mcap_usd": null,
+      "listed_at": "2023-05-01",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "juniper-pay",
+      "name": "Juniper Pay",
+      "category": "Payments",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 111770119,
+      "change_7d": 15,
+      "mcap_usd": null,
+      "listed_at": "2022-01-01",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kite-pay",
+      "name": "Kite Pay",
+      "category": "Prediction Market",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 514048935,
+      "change_7d": 5.9,
+      "mcap_usd": null,
+      "listed_at": "2023-12-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "north-pool",
+      "name": "North Pool",
+      "category": "Payments",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 475672072,
+      "change_7d": 58.7,
+      "mcap_usd": null,
+      "listed_at": "2024-04-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kite-index",
+      "name": "Kite Index",
+      "category": "Payments",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 117769106,
+      "change_7d": 4.2,
+      "mcap_usd": null,
+      "listed_at": "2024-02-09",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ember-perps",
+      "name": "Ember Perps",
+      "category": "Insurance",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 898961577,
+      "change_7d": -21.1,
+      "mcap_usd": null,
+      "listed_at": "2024-06-14",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kite-swap",
+      "name": "Kite Swap",
+      "category": "RWA",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 586256709,
+      "change_7d": 16.4,
+      "mcap_usd": null,
+      "listed_at": "2025-11-21",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harbor-index",
+      "name": "Harbor Index",
+      "category": "Derivatives",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 828170170,
+      "change_7d": 42.2,
+      "mcap_usd": null,
+      "listed_at": "2023-10-25",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harbor-swap",
+      "name": "Harbor Swap",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 314018495,
+      "change_7d": -4.2,
+      "mcap_usd": null,
+      "listed_at": "2023-02-02",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-markets",
+      "name": "Ridge Markets",
+      "category": "Yield",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 737084208,
+      "change_7d": 28,
+      "mcap_usd": null,
+      "listed_at": "2022-02-02",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "basalt-pay",
+      "name": "Basalt Pay",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 23351329,
+      "change_7d": -26.3,
+      "mcap_usd": null,
+      "listed_at": "2022-07-23",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "cinder-pool",
+      "name": "Cinder Pool",
+      "category": "Insurance",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 317834079,
+      "change_7d": 57.2,
+      "mcap_usd": null,
+      "listed_at": "2025-12-08",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ember-yield",
+      "name": "Ember Yield",
+      "category": "Yield",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 899123871,
+      "change_7d": 17.9,
+      "mcap_usd": null,
+      "listed_at": "2023-05-02",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ember-lend",
+      "name": "Ember Lend",
+      "category": "Payments",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 439982092,
+      "change_7d": -1,
+      "mcap_usd": null,
+      "listed_at": "2024-02-09",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "quartz-lend",
+      "name": "Quartz Lend",
+      "category": "Prediction Market",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 632100547,
+      "change_7d": 39,
+      "mcap_usd": null,
+      "listed_at": "2023-01-20",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "sable-lend",
+      "name": "Sable Lend",
+      "category": "Dexes",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 204107741,
+      "change_7d": 9.3,
+      "mcap_usd": null,
+      "listed_at": "2024-09-02",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "garnet-perps",
+      "name": "Garnet Perps",
+      "category": "RWA",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 836110954,
+      "change_7d": 42.1,
+      "mcap_usd": null,
+      "listed_at": "2025-03-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "garnet-yield",
+      "name": "Garnet Yield",
+      "category": "Insurance",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 319218342,
+      "change_7d": -11,
+      "mcap_usd": null,
+      "listed_at": "2025-07-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "delta-markets",
+      "name": "Delta Markets",
+      "category": "Payments",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 554580867,
+      "change_7d": 41.3,
+      "mcap_usd": null,
+      "listed_at": "2025-10-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mesa-markets",
+      "name": "Mesa Markets",
+      "category": "Derivatives",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 154102041,
+      "change_7d": 2.5,
+      "mcap_usd": null,
+      "listed_at": "2023-06-08",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyx-markets",
+      "name": "Onyx Markets",
+      "category": "Dexes",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 847314785,
+      "change_7d": 6.7,
+      "mcap_usd": null,
+      "listed_at": "2023-11-25",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyx-pay",
+      "name": "Onyx Pay",
+      "category": "Prediction Market",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 897515413,
+      "change_7d": 36,
+      "mcap_usd": null,
+      "listed_at": "2024-09-05",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "north-vault",
+      "name": "North Vault",
+      "category": "Payments",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 162973309,
+      "change_7d": 11,
+      "mcap_usd": null,
+      "listed_at": "2025-12-19",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "indigo-pay",
+      "name": "Indigo Pay",
+      "category": "Lending",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 339410980,
+      "change_7d": 13.4,
+      "mcap_usd": null,
+      "listed_at": "2025-12-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "fable-pool",
+      "name": "Fable Pool",
+      "category": "RWA",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 175734440,
+      "change_7d": 35.9,
+      "mcap_usd": null,
+      "listed_at": "2025-04-22",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ember-vault",
+      "name": "Ember Vault",
+      "category": "Indexes",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 71800254,
+      "change_7d": -5.1,
+      "mcap_usd": null,
+      "listed_at": "2022-09-04",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harbor-cover",
+      "name": "Harbor Cover",
+      "category": "Dexes",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 273165792,
+      "change_7d": -4.2,
+      "mcap_usd": null,
+      "listed_at": "2022-09-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "indigo-lend",
+      "name": "Indigo Lend",
+      "category": "Indexes",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 10654871,
+      "change_7d": -6.5,
+      "mcap_usd": null,
+      "listed_at": "2023-05-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "cinder-markets",
+      "name": "Cinder Markets",
+      "category": "Prediction Market",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 100103935,
+      "change_7d": 58.9,
+      "mcap_usd": null,
+      "listed_at": "2022-05-23",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "indigo-cover",
+      "name": "Indigo Cover",
+      "category": "Prediction Market",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 569291683,
+      "change_7d": 36.1,
+      "mcap_usd": null,
+      "listed_at": "2022-04-07",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "prairie-vault",
+      "name": "Prairie Vault",
+      "category": "Derivatives",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 627653463,
+      "change_7d": -0.7,
+      "mcap_usd": null,
+      "listed_at": "2025-07-09",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "indigo-markets",
+      "name": "Indigo Markets",
+      "category": "RWA",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 505552734,
+      "change_7d": -8.4,
+      "mcap_usd": null,
+      "listed_at": "2022-10-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "amber-index",
+      "name": "Amber Index",
+      "category": "Indexes",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 779112254,
+      "change_7d": 48.1,
+      "mcap_usd": null,
+      "listed_at": "2025-09-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tide-swap",
+      "name": "Tide Swap",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 165544448,
+      "change_7d": 56.1,
+      "mcap_usd": null,
+      "listed_at": "2025-06-20",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumen-swap",
+      "name": "Lumen Swap",
+      "category": "Derivatives",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 211509094,
+      "change_7d": 13.8,
+      "mcap_usd": null,
+      "listed_at": "2023-06-20",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "north-lend",
+      "name": "North Lend",
+      "category": "Prediction Market",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 647747818,
+      "change_7d": -29.2,
+      "mcap_usd": null,
+      "listed_at": "2025-05-04",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "north-yield",
+      "name": "North Yield",
+      "category": "Yield",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 80778073,
+      "change_7d": 18.9,
+      "mcap_usd": null,
+      "listed_at": "2024-01-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "north-perps",
+      "name": "North Perps",
+      "category": "Prediction Market",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 817476645,
+      "change_7d": -15.2,
+      "mcap_usd": null,
+      "listed_at": "2022-11-05",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "fable-lend",
+      "name": "Fable Lend",
+      "category": "Lending",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 611108670,
+      "change_7d": 49.3,
+      "mcap_usd": null,
+      "listed_at": "2022-05-09",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "amber-cover",
+      "name": "Amber Cover",
+      "category": "Insurance",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 77997508,
+      "change_7d": -7.9,
+      "mcap_usd": null,
+      "listed_at": "2024-07-09",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyx-swap",
+      "name": "Onyx Swap",
+      "category": "Insurance",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 391162541,
+      "change_7d": 44.6,
+      "mcap_usd": null,
+      "listed_at": "2022-10-28",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "cinder-cover",
+      "name": "Cinder Cover",
+      "category": "Derivatives",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 782349125,
+      "change_7d": -5.8,
+      "mcap_usd": null,
+      "listed_at": "2024-11-27",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "indigo-vault",
+      "name": "Indigo Vault",
+      "category": "Payments",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 318993581,
+      "change_7d": 30.6,
+      "mcap_usd": null,
+      "listed_at": "2024-12-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "garnet-pool",
+      "name": "Garnet Pool",
+      "category": "Indexes",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 169929235,
+      "change_7d": 57.1,
+      "mcap_usd": null,
+      "listed_at": "2022-01-21",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "cinder-swap",
+      "name": "Cinder Swap",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 454102427,
+      "change_7d": -23.6,
+      "mcap_usd": null,
+      "listed_at": "2022-11-20",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "cinder-perps",
+      "name": "Cinder Perps",
+      "category": "RWA",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 831279864,
+      "change_7d": 34.1,
+      "mcap_usd": null,
+      "listed_at": "2023-10-19",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ember-pay",
+      "name": "Ember Pay",
+      "category": "Derivatives",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 630600091,
+      "change_7d": 27.7,
+      "mcap_usd": null,
+      "listed_at": "2025-08-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "prairie-lend",
+      "name": "Prairie Lend",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 86583967,
+      "change_7d": 24.5,
+      "mcap_usd": null,
+      "listed_at": "2024-10-27",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kite-perps",
+      "name": "Kite Perps",
+      "category": "Prediction Market",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 355785135,
+      "change_7d": 26.7,
+      "mcap_usd": null,
+      "listed_at": "2022-12-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ember-swap",
+      "name": "Ember Swap",
+      "category": "Yield",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 505955255,
+      "change_7d": 41,
+      "mcap_usd": null,
+      "listed_at": "2024-05-01",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "delta-yield",
+      "name": "Delta Yield",
+      "category": "Indexes",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 221045437,
+      "change_7d": -27.5,
+      "mcap_usd": null,
+      "listed_at": "2023-10-19",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "basalt-pool",
+      "name": "Basalt Pool",
+      "category": "Prediction Market",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 415115778,
+      "change_7d": -18.5,
+      "mcap_usd": null,
+      "listed_at": "2023-07-08",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "juniper-pool",
+      "name": "Juniper Pool",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 776323555,
+      "change_7d": -9.1,
+      "mcap_usd": null,
+      "listed_at": "2023-08-06",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "sable-index",
+      "name": "Sable Index",
+      "category": "Lending",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 631394838,
+      "change_7d": 2.1,
+      "mcap_usd": null,
+      "listed_at": "2025-06-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "fable-yield",
+      "name": "Fable Yield",
+      "category": "Prediction Market",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 178231199,
+      "change_7d": 57.6,
+      "mcap_usd": null,
+      "listed_at": "2024-08-20",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "basalt-lend",
+      "name": "Basalt Lend",
+      "category": "Insurance",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 345300617,
+      "change_7d": -22.4,
+      "mcap_usd": null,
+      "listed_at": "2025-06-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "delta-pay",
+      "name": "Delta Pay",
+      "category": "Derivatives",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 639565383,
+      "change_7d": -25,
+      "mcap_usd": null,
+      "listed_at": "2025-03-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "basalt-perps",
+      "name": "Basalt Perps",
+      "category": "Payments",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 280894888,
+      "change_7d": 51.7,
+      "mcap_usd": null,
+      "listed_at": "2024-07-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kite-cover",
+      "name": "Kite Cover",
+      "category": "Dexes",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 557411287,
+      "change_7d": 30.2,
+      "mcap_usd": null,
+      "listed_at": "2023-01-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "delta-vault",
+      "name": "Delta Vault",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 876976014,
+      "change_7d": 38.2,
+      "mcap_usd": null,
+      "listed_at": "2022-05-01",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tide-pool",
+      "name": "Tide Pool",
+      "category": "RWA",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 527027670,
+      "change_7d": 20.4,
+      "mcap_usd": null,
+      "listed_at": "2022-08-10",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "delta-swap",
+      "name": "Delta Swap",
+      "category": "Insurance",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 133039330,
+      "change_7d": -13.4,
+      "mcap_usd": null,
+      "listed_at": "2022-02-05",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harbor-pool",
+      "name": "Harbor Pool",
+      "category": "Insurance",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 1033792,
+      "change_7d": 42,
+      "mcap_usd": null,
+      "listed_at": "2025-02-21",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "basalt-index",
+      "name": "Basalt Index",
+      "category": "RWA",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 72002325,
+      "change_7d": -29,
+      "mcap_usd": null,
+      "listed_at": "2023-05-03",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "amber-yield",
+      "name": "Amber Yield",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 194819281,
+      "change_7d": 26.1,
+      "mcap_usd": null,
+      "listed_at": "2023-08-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "juniper-vault",
+      "name": "Juniper Vault",
+      "category": "Derivatives",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 118770200,
+      "change_7d": 2.8,
+      "mcap_usd": null,
+      "listed_at": "2024-10-04",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mesa-index",
+      "name": "Mesa Index",
+      "category": "Payments",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 651098873,
+      "change_7d": -28.8,
+      "mcap_usd": null,
+      "listed_at": "2023-01-05",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tide-index",
+      "name": "Tide Index",
+      "category": "Derivatives",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 68656112,
+      "change_7d": 7.8,
+      "mcap_usd": null,
+      "listed_at": "2024-03-15",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "juniper-index",
+      "name": "Juniper Index",
+      "category": "Lending",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 583349528,
+      "change_7d": 19.9,
+      "mcap_usd": null,
+      "listed_at": "2023-02-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "garnet-swap",
+      "name": "Garnet Swap",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 872378184,
+      "change_7d": 24.7,
+      "mcap_usd": null,
+      "listed_at": "2024-03-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "tide-vault",
+      "name": "Tide Vault",
+      "category": "RWA",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 456981759,
+      "change_7d": -15.7,
+      "mcap_usd": null,
+      "listed_at": "2025-11-21",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyx-cover",
+      "name": "Onyx Cover",
+      "category": "Indexes",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 55811478,
+      "change_7d": -20.3,
+      "mcap_usd": null,
+      "listed_at": "2024-02-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyx-perps",
+      "name": "Onyx Perps",
+      "category": "Yield",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 557482463,
+      "change_7d": 58.9,
+      "mcap_usd": null,
+      "listed_at": "2023-11-20",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "basalt-swap",
+      "name": "Basalt Swap",
+      "category": "Indexes",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 351035892,
+      "change_7d": -18.6,
+      "mcap_usd": null,
+      "listed_at": "2024-05-09",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mesa-swap",
+      "name": "Mesa Swap",
+      "category": "Insurance",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 844985709,
+      "change_7d": 19,
+      "mcap_usd": null,
+      "listed_at": "2023-11-03",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-pay",
+      "name": "Ridge Pay",
+      "category": "RWA",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 365517235,
+      "change_7d": 8.8,
+      "mcap_usd": null,
+      "listed_at": "2024-11-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyx-index",
+      "name": "Onyx Index",
+      "category": "RWA",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 539596865,
+      "change_7d": 16,
+      "mcap_usd": null,
+      "listed_at": "2022-08-03",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumen-markets",
+      "name": "Lumen Markets",
+      "category": "Insurance",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 340055801,
+      "change_7d": 43.9,
+      "mcap_usd": null,
+      "listed_at": "2024-04-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "sable-vault",
+      "name": "Sable Vault",
+      "category": "Prediction Market",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 691836230,
+      "change_7d": -2.7,
+      "mcap_usd": null,
+      "listed_at": "2024-07-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "cinder-pay",
+      "name": "Cinder Pay",
+      "category": "Dexes",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 560101078,
+      "change_7d": -20.3,
+      "mcap_usd": null,
+      "listed_at": "2024-07-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "kite-lend",
+      "name": "Kite Lend",
+      "category": "Lending",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 48547584,
+      "change_7d": 1.4,
+      "mcap_usd": null,
+      "listed_at": "2023-03-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "lumen-index",
+      "name": "Lumen Index",
+      "category": "RWA",
+      "chains": [
+        "Polygon"
+      ],
+      "tvl_usd": 549264789,
+      "change_7d": 49.4,
+      "mcap_usd": null,
+      "listed_at": "2022-04-25",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "prairie-cover",
+      "name": "Prairie Cover",
+      "category": "Dexes",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 264211683,
+      "change_7d": 50,
+      "mcap_usd": null,
+      "listed_at": "2023-07-24",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ridge-perps",
+      "name": "Ridge Perps",
+      "category": "Payments",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 899738964,
+      "change_7d": 28.8,
+      "mcap_usd": null,
+      "listed_at": "2024-03-13",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "onyx-lend",
+      "name": "Onyx Lend",
+      "category": "RWA",
+      "chains": [
+        "Optimism"
+      ],
+      "tvl_usd": 555603076,
+      "change_7d": 4.1,
+      "mcap_usd": null,
+      "listed_at": "2022-05-01",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mesa-perps",
+      "name": "Mesa Perps",
+      "category": "Lending",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 394039754,
+      "change_7d": 22.7,
+      "mcap_usd": null,
+      "listed_at": "2022-07-25",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "garnet-cover",
+      "name": "Garnet Cover",
+      "category": "Lending",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 115875116,
+      "change_7d": -2.3,
+      "mcap_usd": null,
+      "listed_at": "2024-02-12",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harbor-markets",
+      "name": "Harbor Markets",
+      "category": "Lending",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 412769450,
+      "change_7d": 0.1,
+      "mcap_usd": null,
+      "listed_at": "2025-07-08",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "garnet-lend",
+      "name": "Garnet Lend",
+      "category": "Dexes",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 575824276,
+      "change_7d": 37.8,
+      "mcap_usd": null,
+      "listed_at": "2025-03-17",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "ember-cover",
+      "name": "Ember Cover",
+      "category": "Lending",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 700154153,
+      "change_7d": 43.5,
+      "mcap_usd": null,
+      "listed_at": "2025-12-18",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "harbor-yield",
+      "name": "Harbor Yield",
+      "category": "Lending",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 459811146,
+      "change_7d": 33.2,
+      "mcap_usd": null,
+      "listed_at": "2022-03-20",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "basalt-cover",
+      "name": "Basalt Cover",
+      "category": "Dexes",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvl_usd": 580040234,
+      "change_7d": 54.5,
+      "mcap_usd": null,
+      "listed_at": "2025-02-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "mesa-vault",
+      "name": "Mesa Vault",
+      "category": "Dexes",
+      "chains": [
+        "Base"
+      ],
+      "tvl_usd": 766565821,
+      "change_7d": -22.2,
+      "mcap_usd": null,
+      "listed_at": "2023-02-11",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "cinder-yield",
+      "name": "Cinder Yield",
+      "category": "Payments",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 899547981,
+      "change_7d": 26.2,
+      "mcap_usd": null,
+      "listed_at": "2022-02-16",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "indigo-yield",
+      "name": "Indigo Yield",
+      "category": "Derivatives",
+      "chains": [
+        "Solana"
+      ],
+      "tvl_usd": 470359009,
+      "change_7d": -15.7,
+      "mcap_usd": null,
+      "listed_at": "2025-01-26",
+      "gecko_id": null,
+      "symbol": null
+    },
+    {
+      "slug": "juniper-yield",
+      "name": "Juniper Yield",
+      "category": "Prediction Market",
+      "chains": [
+        "Arbitrum"
+      ],
+      "tvl_usd": 546689875,
+      "change_7d": -6.7,
+      "mcap_usd": null,
+      "listed_at": "2024-10-16",
+      "gecko_id": null,
+      "symbol": null
+    }
+  ],
+  "watchlist": [
+    "amber-vault",
+    "quartz-swap",
+    "mesa-pay",
+    "ridge-index",
+    "cinder-lend",
+    "ridge-yield",
+    "harbor-lend",
+    "prairie-markets",
+    "amber-swap",
+    "prairie-swap"
+  ]
+}

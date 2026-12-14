@@ -1,0 +1,32 @@
+{
+  "author": "andk08",
+  "bugs": {
+    "url": "https://github.com/andk08/token-launch-radar/issues"
+  },
+  "description": "Open-source radar that ranks pre-token DeFi protocols by implied value, with a step-by-step farm plan for each one.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "homepage": "https://github.com/andk08/token-launch-radar#readme",
+  "keywords": [
+    "defi",
+    "token-launch",
+    "airdrop",
+    "radar",
+    "dashboard",
+    "typescript"
+  ],
+  "license": "MIT",
+  "name": "token-launch-radar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andk08/token-launch-radar.git"
+  },
+  "scripts": {
+    "demo": "mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts --input examples/snapshot.json",
+    "example": "node examples/make-example-snapshot.ts > examples/snapshot.json",
+    "test": "node --test test/model.test.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
